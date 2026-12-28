@@ -41,7 +41,7 @@ The following results are reported by the project for its validation split and t
 | Inference benchmark | ~52 FPS, under 20 ms reported latency |
 | ST-GCN checkpoint | 3.1M parameters, 9.3 MB |
 
-The reported inference benchmark used an Intel Core i7-13700H and NVIDIA RTX 4060. A separate head-on fall video test showed the visual prediction change from 91.0% Normal ADL to a Fall prediction after the RMS-based audio override. This is an individual test clip, not a population-level result.
+The reported inference benchmark used a Ryzen7 6800H and NVIDIA RTX 3070 Laptop GPU. A separate head-on fall video test showed the visual prediction change from 91.0% Normal ADL to a Fall prediction after the RMS-based audio override. This is an individual test clip, not a population-level result.
 
 The validation set includes few fall examples, so accuracy and fall-detection results should be interpreted with that limitation in mind.
 
