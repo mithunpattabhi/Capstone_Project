@@ -1,0 +1,25 @@
+# Core Deep Learning & Scientific Computing
+numpy<2.0.0
+scikit-learn
+
+# PyTorch (Standard pip installs CPU or CUDA if using wheel index; see setup instructions)
+torch
+torchvision
+
+# Computer Vision & Pose Landmarking
+opencv-python
+mediapipe
+ultralytics
+
+# Audio & Video Processing
+librosa
+moviepy
+
+# Web Dashboard (Flask)
+flask
+
+
+python-docx
+matplotlib
+fpdf2
+
