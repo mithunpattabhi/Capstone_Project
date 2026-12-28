@@ -110,10 +110,8 @@ Press `q` in the inference window to exit.
 │   ├── inference.py
 │   ├── process_user_video.py
 │   └── Capstone_Model_Development.ipynb
-├── Dataset/
-├── Datasets_Usage/
-├── paper_figures/
 ├── app.py
+└── debug_audio.py
 └── requirements.txt
 ```
 
